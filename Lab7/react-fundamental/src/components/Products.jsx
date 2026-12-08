@@ -1,0 +1,45 @@
+
+import { useState, useEffect } from "react";
+
+const Products = () => {
+    const [products, setProducts] = useState([]);
+
+    const loadProducts = async () => {
+        try {
+            const res = await fetch('https://dummyjson.com/products');
+            const data = await res.json();
+
+            setProducts(data.products);
+
+        } catch (error) {
+            console.log('Error:', error);
+        }
+    };
+
+    useEffect(() => {
+        loadProducts();
+    }, []);
+
+    return (
+        <>
+            <h1>Total Products: {products.length}</h1>
+
+            {
+                products.map((item) => (
+                    <div key={item.id}>
+                        <h2>{item.title}</h2>
+                        <img
+                            src={item.thumbnail}
+                            alt={item.title}
+                            width="150"
+                        />
+                        <p>Price: ${item.price}</p>
+                        <p>Rating: {item.rating}</p>
+                    </div>
+                ))
+            }
+        </>
+    );
+};
+
+export default Products;
