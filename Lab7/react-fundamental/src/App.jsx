@@ -116,11 +116,12 @@ export default function App()  {
 */
 
 
-import BookList from "./components/BookList";
-import { useState } from "react";
-import MyButton from "./components/MyButton";
-import StateTest from "./components/StateTest";
+// import BookList from "./components/BookList";
+// import { useState } from "react";
+// import MyButton from "./components/MyButton";
+// import StateTest from "./components/StateTest";
 import Products from "./components/Products";
+import Products19 from "./components/Products19";
 
 export default function App() {
 
@@ -129,7 +130,7 @@ export default function App() {
   //  counter++;
   //  console.log('Counter:', counter);
 
-  const [counter, setCounter] = useState(1);
+  // const [counter, setCounter] = useState(1);
 
   //function handleClick() {
   //  setCounter(counter + 1);
@@ -138,11 +139,11 @@ export default function App() {
 
   return (
     <>
-      <h1>Hello React</h1>
+      {/* <h1>Hello React</h1> */}
 
       {/* <BookList /> */}
 
-      <h2>Counter: {counter}</h2>
+      {/* <h2>Counter: {counter}</h2>
 
       <button onClick={() => setCounter(counter + 1)}>
         Click Me
@@ -155,11 +156,13 @@ export default function App() {
 
       <button onClick={() => setCounter(counter - 1)}>
         Decrease
-      </button>
+      </button> */}
 
       <Products />
 
-      <StateTest />
+      <Products19 />
+
+      {/* <StateTest /> */}
     </>
   );
 }
