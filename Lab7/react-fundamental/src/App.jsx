@@ -120,8 +120,10 @@ export default function App()  {
 // import { useState } from "react";
 // import MyButton from "./components/MyButton";
 // import StateTest from "./components/StateTest";
-import Products from "./components/Products";
-import Products19 from "./components/Products19";
+// import Products from "./components/Products";
+// import Products19 from "./components/Products19";
+import Login from "./components/Login";
+import Login19 from "./components/Login19";
 
 export default function App() {
 
@@ -157,10 +159,11 @@ export default function App() {
       <button onClick={() => setCounter(counter - 1)}>
         Decrease
       </button> */}
-
-      <Products />
-
-      <Products19 />
+      
+      <Login />
+      <Login19 />
+      {/* <Products /> */}
+      {/* <Products19 /> */}
 
       {/* <StateTest /> */}
     </>
